@@ -1,0 +1,7 @@
+name: DogClicker
+version: 1.0.0
+main: me.dogclicker.DogClicker
+api-version: '1.21'
+commands:
+  clicker:
+    usage: /clicker give <user>
